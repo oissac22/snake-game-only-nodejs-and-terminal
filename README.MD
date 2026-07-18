@@ -7,3 +7,32 @@
 
 - rode o comando "node main.ts"
 - você deve usar o node com suporte a ts nativo, recomendo o 24
+
+
+# Preview:
+
+```
+######################
+#                   O#
+#              O     #
+#                   O#
+#                    #
+#                    #
+#                    #
+#                    #
+#       O           O#
+#       O            #
+#       O            #
+#       O            #
+#       O            #
+#       O            #
+#                    #
+#                  O #
+#                O   #
+#          O         #
+#                    #
+#                    #
+#  O                 #
+######################
+ Score: 5
+```
