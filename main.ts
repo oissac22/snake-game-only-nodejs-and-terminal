@@ -1,6 +1,5 @@
 //@ts-check
 
-// const APPLE = "\u{1f34e}";
 const APPLE = "\x1b[31mO\x1b[0m";
 const BODY = "\x1b[34mO\x1b[0m";
 const SIZE = 20;

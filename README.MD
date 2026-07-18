@@ -1,4 +1,4 @@
-# Snake game in terminal
+# Snake game in the terminal
 
 - run the command "node main.ts"
 - you should use the node with TS native suport, I recommend the 24
